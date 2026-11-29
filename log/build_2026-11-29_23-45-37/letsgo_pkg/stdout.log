@@ -1,0 +1,24 @@
+running egg_info
+writing build/letsgo_pkg/letsgo_pkg.egg-info/PKG-INFO
+writing dependency_links to build/letsgo_pkg/letsgo_pkg.egg-info/dependency_links.txt
+writing entry points to build/letsgo_pkg/letsgo_pkg.egg-info/entry_points.txt
+writing requirements to build/letsgo_pkg/letsgo_pkg.egg-info/requires.txt
+writing top-level names to build/letsgo_pkg/letsgo_pkg.egg-info/top_level.txt
+reading manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+writing manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying letsgo_pkg/scripts/listener.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+running install
+running install_lib
+copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts/listener.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts/listener.py to listener.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying build/letsgo_pkg/letsgo_pkg.egg-info to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing first_node script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+Installing listener script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+Installing talker script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+writing list of installed files to '/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log'

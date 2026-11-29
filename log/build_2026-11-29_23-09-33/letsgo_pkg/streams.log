@@ -1,0 +1,46 @@
+[0.481s] Invoking command in '/home/helga/ros2_ws/src/letsgo_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/letsgo_pkg build --build-base /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build install --record /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log --install-scripts $base/lib/letsgo_pkg --single-version-externally-managed install_data
+[0.609s] running egg_info
+[0.609s] creating build/letsgo_pkg/letsgo_pkg.egg-info
+[0.616s] writing build/letsgo_pkg/letsgo_pkg.egg-info/PKG-INFO
+[0.617s] writing dependency_links to build/letsgo_pkg/letsgo_pkg.egg-info/dependency_links.txt
+[0.617s] writing entry points to build/letsgo_pkg/letsgo_pkg.egg-info/entry_points.txt
+[0.617s] writing requirements to build/letsgo_pkg/letsgo_pkg.egg-info/requires.txt
+[0.617s] writing top-level names to build/letsgo_pkg/letsgo_pkg.egg-info/top_level.txt
+[0.617s] writing manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+[0.633s] reading manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+[0.633s] writing manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+[0.633s] running build
+[0.633s] running build_py
+[0.633s] creating /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build
+[0.633s] creating /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib
+[0.633s] creating /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg
+[0.634s] copying letsgo_pkg/__init__.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg
+[0.634s] creating /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+[0.634s] copying letsgo_pkg/scripts/__init__.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+[0.634s] copying letsgo_pkg/scripts/first_node.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+[0.637s] copying letsgo_pkg/scripts/talker.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+[0.638s] running install
+[0.641s] running install_lib
+[0.649s] creating /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg
+[0.649s] copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/__init__.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg
+[0.649s] creating /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+[0.649s] copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts/__init__.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+[0.649s] copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts/first_node.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+[0.649s] copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts/talker.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+[0.649s] byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/__init__.py to __init__.cpython-312.pyc
+[0.650s] byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts/__init__.py to __init__.cpython-312.pyc
+[0.650s] byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts/first_node.py to first_node.cpython-312.pyc
+[0.650s] byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts/talker.py to talker.cpython-312.pyc
+[0.650s] running install_data
+[0.650s] creating /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/share/ament_index
+[0.650s] creating /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/share/ament_index/resource_index
+[0.650s] creating /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/share/ament_index/resource_index/packages
+[0.650s] copying resource/letsgo_pkg -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/share/ament_index/resource_index/packages
+[0.650s] copying package.xml -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/share/letsgo_pkg
+[0.650s] running install_egg_info
+[0.659s] Copying build/letsgo_pkg/letsgo_pkg.egg-info to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg-0.0.0-py3.12.egg-info
+[0.659s] running install_scripts
+[0.718s] Installing first_node script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[0.718s] Installing talker script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[0.718s] writing list of installed files to '/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log'
+[0.732s] Invoked command in '/home/helga/ros2_ws/src/letsgo_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/letsgo_pkg build --build-base /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build install --record /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log --install-scripts $base/lib/letsgo_pkg --single-version-externally-managed install_data

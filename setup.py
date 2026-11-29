@@ -25,6 +25,10 @@ setup(
     entry_points={
     'console_scripts': [
         'first_node = letsgo_pkg.scripts.first_node:main',
+        'talker = letsgo_pkg.scripts.talker:main',
+        'listener = letsgo_pkg.scripts.listener:main',
+        'even_publisher = letsgo_pkg.scripts.even_number_publisher:main',
+        'overflow_listener = letsgo_pkg.scripts.overflow_listener:main',
     ],
 },
 )

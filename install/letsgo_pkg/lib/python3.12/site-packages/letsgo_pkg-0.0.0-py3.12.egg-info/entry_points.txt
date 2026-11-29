@@ -1,0 +1,4 @@
+[console_scripts]
+first_node = letsgo_pkg.scripts.first_node:main
+listener = letsgo_pkg.scripts.listener:main
+talker = letsgo_pkg.scripts.talker:main
