@@ -11,8 +11,10 @@ build/letsgo_pkg/letsgo_pkg.egg-info/top_level.txt
 build/letsgo_pkg/letsgo_pkg.egg-info/zip-safe
 letsgo_pkg/__init__.py
 letsgo_pkg/scripts/__init__.py
+letsgo_pkg/scripts/even_number_publisher.py
 letsgo_pkg/scripts/first_node.py
 letsgo_pkg/scripts/listener.py
+letsgo_pkg/scripts/overflow_listener.py
 letsgo_pkg/scripts/talker.py
 resource/letsgo_pkg
 test/test_copyright.py

@@ -1,0 +1,31 @@
+[0.931s] Invoking command in '/home/helga/ros2_ws/src/letsgo_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/letsgo_pkg build --build-base /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build install --record /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log --install-scripts $base/lib/letsgo_pkg --single-version-externally-managed install_data
+[1.207s] running egg_info
+[1.224s] writing build/letsgo_pkg/letsgo_pkg.egg-info/PKG-INFO
+[1.230s] writing dependency_links to build/letsgo_pkg/letsgo_pkg.egg-info/dependency_links.txt
+[1.230s] writing entry points to build/letsgo_pkg/letsgo_pkg.egg-info/entry_points.txt
+[1.230s] writing requirements to build/letsgo_pkg/letsgo_pkg.egg-info/requires.txt
+[1.231s] writing top-level names to build/letsgo_pkg/letsgo_pkg.egg-info/top_level.txt
+[1.265s] reading manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+[1.267s] writing manifest file 'build/letsgo_pkg/letsgo_pkg.egg-info/SOURCES.txt'
+[1.267s] running build
+[1.267s] running build_py
+[1.268s] copying letsgo_pkg/scripts/even_number_publisher.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+[1.269s] copying letsgo_pkg/scripts/overflow_listener.py -> /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts
+[1.269s] running install
+[1.277s] running install_lib
+[1.294s] copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts/even_number_publisher.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+[1.295s] copying /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build/lib/letsgo_pkg/scripts/overflow_listener.py -> /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts
+[1.295s] byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts/even_number_publisher.py to even_number_publisher.cpython-312.pyc
+[1.296s] byte-compiling /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg/scripts/overflow_listener.py to overflow_listener.cpython-312.pyc
+[1.297s] running install_data
+[1.297s] running install_egg_info
+[1.316s] removing '/home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.316s] Copying build/letsgo_pkg/letsgo_pkg.egg-info to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages/letsgo_pkg-0.0.0-py3.12.egg-info
+[1.317s] running install_scripts
+[1.441s] Installing even_publisher script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[1.442s] Installing first_node script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[1.443s] Installing listener script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[1.443s] Installing overflow_listener script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[1.443s] Installing talker script to /home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/letsgo_pkg
+[1.443s] writing list of installed files to '/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log'
+[1.471s] Invoked command in '/home/helga/ros2_ws/src/letsgo_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/helga/ros2_ws/src/letsgo_pkg/install/letsgo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/letsgo_pkg build --build-base /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/build install --record /home/helga/ros2_ws/src/letsgo_pkg/build/letsgo_pkg/install.log --install-scripts $base/lib/letsgo_pkg --single-version-externally-managed install_data

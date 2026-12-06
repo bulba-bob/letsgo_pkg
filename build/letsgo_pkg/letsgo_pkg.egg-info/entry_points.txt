@@ -1,4 +1,6 @@
 [console_scripts]
+even_publisher = letsgo_pkg.scripts.even_number_publisher:main
 first_node = letsgo_pkg.scripts.first_node:main
 listener = letsgo_pkg.scripts.listener:main
+overflow_listener = letsgo_pkg.scripts.overflow_listener:main
 talker = letsgo_pkg.scripts.talker:main
